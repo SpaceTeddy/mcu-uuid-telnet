@@ -29,7 +29,7 @@
 	"dependencies": {
 		"nomis/uuid-common": "^1.2.0",
 		"nomis/uuid-log": ">=2.3.0,<4",
-		"nomis/uuid-console": "^3.0.0"
+		"uuid-console": "https://github.com/SpaceTeddy/mcu-uuid-console.git"
 	},
 	"build": {
 		"flags": "-Wall -Wextra",
